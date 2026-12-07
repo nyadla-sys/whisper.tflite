@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/nyadla-sys/whisper.tflite,22,16
+/nyadla-sys/whisper.tflite/tree/main/models,6,3
+/nyadla-sys/whisper.tflite/tree/main/whisper_android,3,3
+/nyadla-sys/whisper.tflite/tree/main/whisper_native,3,1
+/nyadla-sys/whisper.tflite/blob/main/LICENSE.txt,2,2
+/nyadla-sys/whisper.tflite/blob/main/whisper_native/README.md,2,1
+/nyadla-sys/whisper.tflite/blob/main/.gitignore,1,1
+/nyadla-sys/whisper.tflite/blob/main/README.md,1,1
+/nyadla-sys/whisper.tflite/blob/main/models/whisper-tiny-en.tflite,1,1
+/nyadla-sys/whisper.tflite/blob/main/whisper_native/dr_wav.h,1,1
